@@ -30,4 +30,4 @@ A wireless Bluetooth Low Energy (BLE) air mouse built with an ESP32-C3 SuperMini
 4. Pair your laptop or PC with the Bluetooth device named **MPU_Mouse**.
 
 ## Circuit Setup
-![Circuit Setup](circuit.jpg)
+![Circuit Setup](circuit_connection.jpeg)
